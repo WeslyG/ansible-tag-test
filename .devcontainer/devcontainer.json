@@ -1,0 +1,14 @@
+{
+  "name": "my-infra",
+  "image": "weslyg/ansible-infra:kubespray-bookworm-ansible9.13.0-1.2.0",
+  "runArgs": [
+    "--cap-add=SYS_ADMIN",  // Optional: Adds capabilities required by some applications
+    "--net=host"            // Optional: Удобно, ходить в kubernetes и другие службы на локальном компе
+  ],
+  "mounts": [
+    "source=${localEnv:HOME}${localEnv:USERPROFILE}/.ssh/,target=/home/vscode/.ssh,readonly,type=bind",
+    "source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind"
+  ],
+  "postCreateCommand": "sudo chown vscode:docker /var/run/docker.sock",
+  "remoteUser": "vscode"
+}
