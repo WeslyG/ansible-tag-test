@@ -1,0 +1,8 @@
+---
+- name: Include Roles Playbook without tags
+  hosts: local
+  gather_facts: false
+  tasks:
+    - name: Include role
+      ansible.builtin.include_role:
+        name: with_include

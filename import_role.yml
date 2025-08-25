@@ -1,0 +1,8 @@
+---
+- name: Import Roles Playbook without tags
+  hosts: local
+  gather_facts: false
+  tasks:
+    - name: Import role
+      ansible.builtin.import_role:
+        name: with_import
