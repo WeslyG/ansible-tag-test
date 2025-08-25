@@ -1,16 +1,5 @@
 ---
-- name: Print without tags
-  ansible.builtin.debug:
-    msg: "print without tags"
-
-- name: Print with tags
-  ansible.builtin.debug:
-    msg: "with tag never and with_import"
+- name: Import tasks from tasks.yml
+  ansible.builtin.import_tasks: tasks.yml
   tags:
-    - never
-
-- name: Print with customTag
-  ansible.builtin.debug:
-    msg: "with tag customTag"
-  tags:
-    - customTag
+    - with_import

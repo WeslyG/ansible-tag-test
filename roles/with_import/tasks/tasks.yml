@@ -1,0 +1,23 @@
+---
+- name: Print without tags
+  ansible.builtin.debug:
+    msg: "print without tags"
+
+- name: Print with never tag only
+  ansible.builtin.debug:
+    msg: "with never tag only"
+  tags:
+    - never
+
+- name: Print with never tag and with_import
+  ansible.builtin.debug:
+    msg: "with never tag and with_import"
+  tags:
+    - never
+    - with_import
+
+- name: Print with with_import only
+  ansible.builtin.debug:
+    msg: "with tag with_import only"
+  tags:
+    - with_import
