@@ -6,5 +6,8 @@
     - name: Include role
       ansible.builtin.include_role:
         name: with_include
+        apply:
+          tags:
+            - with_include_role
       tags:
-        - with_include
+        - with_include_role
