@@ -48,3 +48,1037 @@
 }
 2025-08-25 16:07:08,901 p=34931 u=vscode n=ansible | PLAY RECAP *******************************************************************************************************************************************************************************************************************************************************************************************
 2025-08-25 16:07:08,901 p=34931 u=vscode n=ansible | localhost                  : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-08-27 05:37:19,161 p=1697 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:37:21,085 p=1760 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:37:21,085 p=1760 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:37:21,278 p=1760 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:37:21,280 p=1760 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:37:21,344 p=1760 u=vscode n=ansible | statically imported: /workspaces/ansible-tag-test_malk/roles/with_import/tasks/tasks.yml
+2025-08-27 05:37:21,401 p=1760 u=vscode n=ansible | 1 plays in import_role_with_tag.yml
+2025-08-27 05:37:21,402 p=1760 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:37:21,402 p=1760 u=vscode n=ansible | playbook: import_role_with_tag.yml
+2025-08-27 05:37:21,756 p=1762 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:37:22,421 p=1774 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:47:53,456 p=4602 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:47:53,652 p=4604 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:47:53,845 p=4624 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:47:54,611 p=4657 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:47:54,611 p=4657 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:47:54,713 p=4657 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:47:54,715 p=4657 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:47:54,759 p=4657 u=vscode n=ansible | 1 plays in include_role.yml
+2025-08-27 05:47:54,760 p=4657 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:47:54,761 p=4657 u=vscode n=ansible | playbook: include_role.yml
+2025-08-27 05:47:55,492 p=4660 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:48:09,135 p=4750 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:09,281 p=4752 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:09,692 p=4768 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:10,251 p=4788 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:10,557 p=4790 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:10,913 p=4842 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:48:10,913 p=4842 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:48:11,050 p=4842 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:48:11,054 p=4842 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:48:11,078 p=4813 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:11,113 p=4842 u=vscode n=ansible | 1 plays in include_role_with_tag.yml
+2025-08-27 05:48:11,114 p=4842 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:48:11,115 p=4842 u=vscode n=ansible | playbook: include_role_with_tag.yml
+2025-08-27 05:48:11,950 p=4871 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:48:11,951 p=4871 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:48:12,037 p=4850 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:48:12,092 p=4871 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:48:12,096 p=4871 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:48:12,150 p=4871 u=vscode n=ansible | statically imported: /workspaces/ansible-tag-test_malk/roles/with_import/tasks/tasks.yml
+2025-08-27 05:48:12,194 p=4871 u=vscode n=ansible | 1 plays in import_role.yml
+2025-08-27 05:48:12,194 p=4871 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:48:12,195 p=4871 u=vscode n=ansible | playbook: import_role.yml
+2025-08-27 05:48:12,450 p=4893 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:12,695 p=4896 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:12,995 p=4909 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:13,073 p=4913 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:48:13,960 p=4943 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:48:13,960 p=4943 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:48:14,097 p=4943 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:48:14,101 p=4943 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:48:14,166 p=4943 u=vscode n=ansible | statically imported: /workspaces/ansible-tag-test_malk/roles/with_import/tasks/tasks.yml
+2025-08-27 05:48:14,214 p=4943 u=vscode n=ansible | 1 plays in import_role_with_tag.yml
+2025-08-27 05:48:14,215 p=4943 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:48:14,215 p=4943 u=vscode n=ansible | playbook: import_role_with_tag.yml
+2025-08-27 05:48:15,123 p=4952 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:48:19,291 p=4977 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:20,607 p=5005 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:20,783 p=5045 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:48:20,784 p=5045 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:48:20,926 p=5045 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:48:20,931 p=5045 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:48:21,001 p=5045 u=vscode n=ansible | statically imported: /workspaces/ansible-tag-test_malk/roles/with_import/tasks/tasks.yml
+2025-08-27 05:48:21,055 p=5045 u=vscode n=ansible | 1 plays in import_role_with_tag.yml
+2025-08-27 05:48:21,056 p=5045 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:48:21,056 p=5045 u=vscode n=ansible | playbook: import_role_with_tag.yml
+2025-08-27 05:48:21,155 p=5007 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:21,501 p=5020 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:22,158 p=5054 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:48:22,342 p=5081 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:48:22,342 p=5081 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:48:22,453 p=5081 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:48:22,456 p=5081 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:48:22,502 p=5081 u=vscode n=ansible | 1 plays in include_role.yml
+2025-08-27 05:48:22,502 p=5081 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:48:22,503 p=5081 u=vscode n=ansible | playbook: include_role.yml
+2025-08-27 05:48:23,201 p=5089 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:48:24,606 p=5106 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:24,818 p=5121 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:27,365 p=5157 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:27,535 p=5171 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:35,126 p=5214 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:48:36,291 p=5245 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:48:36,291 p=5245 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:48:36,402 p=5245 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:48:36,406 p=5245 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:48:36,466 p=5245 u=vscode n=ansible | 1 plays in include_role.yml
+2025-08-27 05:48:36,467 p=5245 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:48:36,467 p=5245 u=vscode n=ansible | playbook: include_role.yml
+2025-08-27 05:48:37,583 p=5257 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:48:43,698 p=5345 u=vscode n=ansible | PLAY [Include Roles Playbook without tags] *************************************************************************************************************************************************************************************************************
+2025-08-27 05:48:43,734 p=5345 u=vscode n=ansible | TASK [Include role] ************************************************************************************************************************************************************************************************************************************
+2025-08-27 05:48:43,743 p=5345 u=vscode n=ansible | ERROR! the role 'with_include_role' was not found in /workspaces/ansible-tag-test_malk/roles:/home/vscode/.ansible/roles:/usr/share/ansible/roles:/etc/ansible/roles:/workspaces/ansible-tag-test_malk
+
+The error appears to be in '/workspaces/ansible-tag-test_malk/include_role.yml': line 8, column 15, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+      ansible.builtin.include_role:
+        name: with_include_role
+              ^ here
+
+2025-08-27 05:48:43,743 p=5345 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 05:49:00,783 p=5471 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:00,910 p=5484 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:06,470 p=5604 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:07,736 p=5738 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:07,956 p=5755 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:07,975 p=5783 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:49:07,975 p=5783 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:49:08,143 p=5783 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:49:08,147 p=5783 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:49:08,216 p=5783 u=vscode n=ansible | 1 plays in include_role.yml
+2025-08-27 05:49:08,217 p=5783 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:49:08,218 p=5783 u=vscode n=ansible | playbook: include_role.yml
+2025-08-27 05:49:09,204 p=5789 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:49:10,636 p=5801 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:11,733 p=5846 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:49:11,733 p=5846 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:49:11,834 p=5846 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:49:11,837 p=5846 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:49:11,882 p=5846 u=vscode n=ansible | statically imported: /workspaces/ansible-tag-test_malk/roles/with_import/tasks/tasks.yml
+2025-08-27 05:49:11,918 p=5846 u=vscode n=ansible | 1 plays in import_role_with_tag.yml
+2025-08-27 05:49:11,918 p=5846 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:49:11,919 p=5846 u=vscode n=ansible | playbook: import_role_with_tag.yml
+2025-08-27 05:49:12,692 p=5861 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:49:16,116 p=5892 u=vscode n=ansible | PLAY [Import Roles Playbook without tags] **************************************************************************************************************************************************************************************************************
+2025-08-27 05:49:16,130 p=5892 u=vscode n=ansible | TASK [with_import : Print without tags] ****************************************************************************************************************************************************************************************************************
+2025-08-27 05:49:16,142 p=5892 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "print without tags"
+}
+2025-08-27 05:49:16,144 p=5892 u=vscode n=ansible | TASK [with_import : Print with with_import only] *******************************************************************************************************************************************************************************************************
+2025-08-27 05:49:16,159 p=5892 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with tag with_import only"
+}
+2025-08-27 05:49:16,162 p=5892 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 05:49:16,163 p=5892 u=vscode n=ansible | localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-08-27 05:49:25,854 p=6003 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:26,076 p=6005 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:26,383 p=6019 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:27,510 p=6056 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 05:49:27,510 p=6056 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 05:49:27,649 p=6056 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 05:49:27,653 p=6056 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 05:49:27,717 p=6056 u=vscode n=ansible | statically imported: /workspaces/ansible-tag-test_malk/roles/with_import/tasks/tasks.yml
+2025-08-27 05:49:27,759 p=6056 u=vscode n=ansible | 1 plays in import_role.yml
+2025-08-27 05:49:27,759 p=6056 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 05:49:27,760 p=6056 u=vscode n=ansible | playbook: import_role.yml
+2025-08-27 05:49:28,476 p=6069 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:49:49,574 p=6182 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:49,764 p=6195 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:55,076 p=6351 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:49:55,251 p=6370 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:03,091 p=6427 u=vscode n=ansible | PLAY [Include Roles Playbook without tags] *************************************************************************************************************************************************************************************************************
+2025-08-27 05:50:03,129 p=6427 u=vscode n=ansible | TASK [Include role] ************************************************************************************************************************************************************************************************************************************
+2025-08-27 05:50:03,146 p=6427 u=vscode n=ansible | TASK [with_include : Import tasks from tasks.yml] ******************************************************************************************************************************************************************************************************
+2025-08-27 05:50:03,165 p=6427 u=vscode n=ansible | included: /workspaces/ansible-tag-test_malk/roles/with_include/tasks/tasks.yml for localhost
+2025-08-27 05:50:03,167 p=6427 u=vscode n=ansible | TASK [with_include : Print without tags] ***************************************************************************************************************************************************************************************************************
+2025-08-27 05:50:03,181 p=6427 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "print without tags"
+}
+2025-08-27 05:50:03,183 p=6427 u=vscode n=ansible | TASK [with_include : Print with with_include only] *****************************************************************************************************************************************************************************************************
+2025-08-27 05:50:03,193 p=6427 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with tag with_include only"
+}
+2025-08-27 05:50:03,198 p=6427 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 05:50:03,198 p=6427 u=vscode n=ansible | localhost                  : ok=3    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-08-27 05:50:06,678 p=6469 u=vscode n=ansible | PLAY [Import Roles Playbook without tags] **************************************************************************************************************************************************************************************************************
+2025-08-27 05:50:06,689 p=6469 u=vscode n=ansible | TASK [with_import : Print without tags] ****************************************************************************************************************************************************************************************************************
+2025-08-27 05:50:06,700 p=6469 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "print without tags"
+}
+2025-08-27 05:50:06,703 p=6469 u=vscode n=ansible | TASK [with_import : Print with with_import only] *******************************************************************************************************************************************************************************************************
+2025-08-27 05:50:06,716 p=6469 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with tag with_import only"
+}
+2025-08-27 05:50:06,720 p=6469 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 05:50:06,720 p=6469 u=vscode n=ansible | localhost                  : ok=2    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-08-27 05:50:15,188 p=6563 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:15,366 p=6576 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:16,175 p=6600 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:16,389 p=6614 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:20,239 p=6656 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:20,420 p=6669 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:23,984 p=6704 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:24,159 p=6720 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:27,596 p=6752 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:27,767 p=6754 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:28,033 p=6772 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:28,844 p=6806 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:29,084 p=6808 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:29,540 p=6825 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:29,908 p=6847 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:50:30,675 p=6873 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:30,675 p=6875 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:30,945 p=6892 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:50:31,026 p=6918 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:50:32,324 p=6948 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 05:56:08,083 p=8388 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 05:56:08,284 p=8401 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:00:15,075 p=9424 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:00:15,215 p=9437 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:00:21,976 p=9596 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:00:22,370 p=9609 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:00:25,760 p=9654 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:00:26,112 p=9667 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:00:41,011 p=9798 u=vscode n=ansible | PLAY [Import Roles Playbook without tags] **************************************************************************************************************************************************************************************************************
+2025-08-27 06:00:41,022 p=9798 u=vscode n=ansible | TASK [with_import : Print without tags] ****************************************************************************************************************************************************************************************************************
+2025-08-27 06:00:41,032 p=9798 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "print without tags"
+}
+2025-08-27 06:00:41,034 p=9798 u=vscode n=ansible | TASK [with_import : Print with never tag only] *********************************************************************************************************************************************************************************************************
+2025-08-27 06:00:41,049 p=9798 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with never tag only"
+}
+2025-08-27 06:00:41,051 p=9798 u=vscode n=ansible | TASK [with_import : Print with never tag and with_import] **********************************************************************************************************************************************************************************************
+2025-08-27 06:00:41,066 p=9798 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with never tag and with_import"
+}
+2025-08-27 06:00:41,068 p=9798 u=vscode n=ansible | TASK [with_import : Print with with_import only] *******************************************************************************************************************************************************************************************************
+2025-08-27 06:00:41,083 p=9798 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with tag with_import only"
+}
+2025-08-27 06:00:41,088 p=9798 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 06:00:41,088 p=9798 u=vscode n=ansible | localhost                  : ok=4    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-08-27 06:01:08,753 p=9984 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:08,863 p=9986 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:09,086 p=10000 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:09,972 p=10039 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:01:09,973 p=10039 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:01:10,039 p=10039 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:01:10,041 p=10039 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:01:10,076 p=10039 u=vscode n=ansible | 1 plays in include_role_with_tag.yml
+2025-08-27 06:01:10,077 p=10039 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 06:01:10,077 p=10039 u=vscode n=ansible | playbook: include_role_with_tag.yml
+2025-08-27 06:01:10,715 p=10041 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 06:01:17,951 p=10079 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:19,066 p=10110 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:01:19,066 p=10110 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:01:19,173 p=10110 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:01:19,176 p=10110 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:01:19,214 p=10110 u=vscode n=ansible | 1 plays in include_role_with_tag.yml
+2025-08-27 06:01:19,215 p=10110 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 06:01:19,215 p=10110 u=vscode n=ansible | playbook: include_role_with_tag.yml
+2025-08-27 06:01:19,900 p=10116 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 06:01:34,111 p=10252 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:34,296 p=10265 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:41,626 p=10329 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:41,819 p=10345 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:42,849 p=10363 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:43,047 p=10383 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:44,119 p=10394 u=vscode n=ansible | PLAY [Include Roles Playbook without tags] *************************************************************************************************************************************************************************************************************
+2025-08-27 06:01:44,155 p=10394 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 06:01:47,338 p=10451 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:47,546 p=10465 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:01:59,547 p=10538 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:02:00,636 p=10567 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:02:00,637 p=10567 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:02:00,729 p=10567 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:02:00,733 p=10567 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:02:00,777 p=10567 u=vscode n=ansible | ERROR! Expected a dict for apply but got <class 'ansible.parsing.yaml.objects.AnsibleSequence'> instead
+
+The error appears to be in '/workspaces/ansible-tag-test_malk/include_role_with_tag.yml': line 6, column 7, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+  tasks:
+    - name: Include role
+      ^ here
+
+2025-08-27 06:02:02,042 p=10582 u=vscode n=ansible | ERROR! Expected a dict for apply but got <class 'ansible.parsing.yaml.objects.AnsibleSequence'> instead
+
+The error appears to be in '/workspaces/ansible-tag-test_malk/include_role_with_tag.yml': line 6, column 7, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+  tasks:
+    - name: Include role
+      ^ here
+
+2025-08-27 06:02:32,989 p=10751 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:02:34,112 p=10785 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:02:34,112 p=10785 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:02:34,216 p=10785 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:02:34,219 p=10785 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:02:34,259 p=10785 u=vscode n=ansible | ERROR! Expected a dict for apply but got <class 'ansible.parsing.yaml.objects.AnsibleSequence'> instead
+
+The error appears to be in '/workspaces/ansible-tag-test_malk/include_role_with_tag.yml': line 6, column 7, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+  tasks:
+    - name: Include role
+      ^ here
+
+2025-08-27 06:02:46,264 p=10849 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:02:47,514 p=10879 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:02:47,514 p=10879 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:02:47,611 p=10879 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:02:47,615 p=10879 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:02:47,660 p=10879 u=vscode n=ansible | ERROR! Expected a dict for apply but got <class 'ansible.parsing.yaml.objects.AnsibleSequence'> instead
+
+The error appears to be in '/workspaces/ansible-tag-test_malk/include_role_with_tag.yml': line 6, column 7, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+  tasks:
+    - name: Include role
+      ^ here
+
+2025-08-27 06:02:55,684 p=10927 u=vscode n=ansible | ERROR! Expected a dict for apply but got <class 'ansible.parsing.yaml.objects.AnsibleSequence'> instead
+
+The error appears to be in '/workspaces/ansible-tag-test_malk/include_role_with_tag.yml': line 6, column 7, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+  tasks:
+    - name: Include role
+      ^ here
+
+2025-08-27 06:03:09,992 p=11057 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:10,137 p=11070 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:10,989 p=11088 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:11,167 p=11108 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:14,215 p=11141 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:14,350 p=11154 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:15,392 p=11179 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:16,526 p=11209 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:03:16,526 p=11209 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:03:16,623 p=11209 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:03:16,626 p=11209 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:03:16,665 p=11209 u=vscode n=ansible | ERROR! Expected a dict for apply but got <class 'ansible.parsing.yaml.objects.AnsibleSequence'> instead
+
+The error appears to be in '/workspaces/ansible-tag-test_malk/include_role_with_tag.yml': line 6, column 7, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+  tasks:
+    - name: Include role
+      ^ here
+
+2025-08-27 06:03:23,670 p=11263 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:23,825 p=11276 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:30,353 p=11322 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:30,627 p=11335 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:31,185 p=11352 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:31,354 p=11365 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:33,247 p=11395 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:33,409 p=11410 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:35,036 p=11425 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:36,196 p=11459 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:03:36,196 p=11459 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:03:36,295 p=11459 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:03:36,297 p=11459 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:03:36,339 p=11459 u=vscode n=ansible | ERROR! Expected a dict for apply but got <class 'ansible.parsing.yaml.objects.AnsibleSequence'> instead
+
+The error appears to be in '/workspaces/ansible-tag-test_malk/include_role_with_tag.yml': line 6, column 7, but may
+be elsewhere in the file depending on the exact syntax problem.
+
+The offending line appears to be:
+
+  tasks:
+    - name: Include role
+      ^ here
+
+2025-08-27 06:03:51,734 p=11530 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:03:52,994 p=11565 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:03:52,994 p=11565 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:03:53,090 p=11565 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:03:53,093 p=11565 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:03:53,134 p=11565 u=vscode n=ansible | 1 plays in include_role_with_tag.yml
+2025-08-27 06:03:53,135 p=11565 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 06:03:53,135 p=11565 u=vscode n=ansible | playbook: include_role_with_tag.yml
+2025-08-27 06:03:53,666 p=11574 u=vscode n=ansible | PLAY [Include Roles Playbook without tags] *************************************************************************************************************************************************************************************************************
+2025-08-27 06:03:53,710 p=11574 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 06:03:53,966 p=11575 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 06:04:07,996 p=11880 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:04:43,537 p=12052 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:04:44,323 p=12083 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:04:44,323 p=12083 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:04:44,385 p=12083 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:04:44,387 p=12083 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:04:44,415 p=12083 u=vscode n=ansible | 1 plays in include_role_with_tag.yml
+2025-08-27 06:04:44,415 p=12083 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 06:04:44,416 p=12083 u=vscode n=ansible | playbook: include_role_with_tag.yml
+2025-08-27 06:04:44,882 p=12085 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 06:04:45,622 p=12096 u=vscode n=ansible | PLAY [Include Roles Playbook without tags] *************************************************************************************************************************************************************************************************************
+2025-08-27 06:04:45,650 p=12096 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 06:04:53,093 p=12165 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:04:53,872 p=12198 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:04:53,872 p=12198 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:04:53,935 p=12198 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:04:53,937 p=12198 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:04:53,969 p=12198 u=vscode n=ansible | 1 plays in include_role_with_tag.yml
+2025-08-27 06:04:53,969 p=12198 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 06:04:53,969 p=12198 u=vscode n=ansible | playbook: include_role_with_tag.yml
+2025-08-27 06:04:54,477 p=12201 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 06:05:26,385 p=12355 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:05:26,544 p=12369 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:05:28,684 p=12390 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:05:29,457 p=12417 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:05:29,457 p=12417 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:05:29,520 p=12417 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:05:29,522 p=12417 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:05:29,552 p=12417 u=vscode n=ansible | 1 plays in include_role_with_tag.yml
+2025-08-27 06:05:29,552 p=12417 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 06:05:29,552 p=12417 u=vscode n=ansible | playbook: include_role_with_tag.yml
+2025-08-27 06:05:30,044 p=12419 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
+2025-08-27 06:05:30,246 p=12423 u=vscode n=ansible | PLAY [Include Roles Playbook without tags] *************************************************************************************************************************************************************************************************************
+2025-08-27 06:05:30,279 p=12423 u=vscode n=ansible | TASK [Include role] ************************************************************************************************************************************************************************************************************************************
+2025-08-27 06:05:30,291 p=12423 u=vscode n=ansible | TASK [with_include : Import tasks from tasks.yml] ******************************************************************************************************************************************************************************************************
+2025-08-27 06:05:30,300 p=12423 u=vscode n=ansible | included: /workspaces/ansible-tag-test_malk/roles/with_include/tasks/tasks.yml for localhost
+2025-08-27 06:05:30,302 p=12423 u=vscode n=ansible | TASK [with_include : Print without tags] ***************************************************************************************************************************************************************************************************************
+2025-08-27 06:05:30,310 p=12423 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "print without tags"
+}
+2025-08-27 06:05:30,311 p=12423 u=vscode n=ansible | TASK [with_include : Print with never only] ************************************************************************************************************************************************************************************************************
+2025-08-27 06:05:30,320 p=12423 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with tag never only"
+}
+2025-08-27 06:05:30,322 p=12423 u=vscode n=ansible | TASK [with_include : Print with never and with_include] ************************************************************************************************************************************************************************************************
+2025-08-27 06:05:30,332 p=12423 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with tag never and with_include"
+}
+2025-08-27 06:05:30,334 p=12423 u=vscode n=ansible | TASK [with_include : Print with with_include only] *****************************************************************************************************************************************************************************************************
+2025-08-27 06:05:30,342 p=12423 u=vscode n=ansible | ok: [localhost] => {
+    "msg": "with tag with_include only"
+}
+2025-08-27 06:05:30,345 p=12423 u=vscode n=ansible | PLAY RECAP *********************************************************************************************************************************************************************************************************************************************
+2025-08-27 06:05:30,345 p=12423 u=vscode n=ansible | localhost                  : ok=5    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+2025-08-27 06:05:34,629 p=12480 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:05:35,641 p=12631 u=vscode n=ansible | ansible-playbook [core 2.16.14]
+  config file = /workspaces/ansible-tag-test_malk/ansible.cfg
+  configured module search path = ['/workspaces/ansible-tag-test_malk/.ansible/modules', '/home/vscode/.ansible/plugins/modules', '/usr/share/ansible/plugins/modules']
+  ansible python module location = /usr/local/lib/python3.12/site-packages/ansible
+  ansible collection location = /workspaces/ansible-tag-test_malk/.ansible/collections:/home/vscode/.ansible/collections:/usr/share/ansible/collections:/usr/local/lib/python3.12/site-packages
+  executable location = /usr/local/bin/ansible-playbook
+  python version = 3.12.10 (main, May 22 2025, 01:29:12) [GCC 12.2.0] (/usr/local/bin/python3.12)
+  jinja version = 3.1.6
+  libyaml = True
+2025-08-27 06:05:35,641 p=12631 u=vscode n=ansible | Using /workspaces/ansible-tag-test_malk/ansible.cfg as config file
+2025-08-27 06:05:35,735 p=12631 u=vscode n=ansible | [WARNING]: No inventory was parsed, only implicit localhost is available
+
+2025-08-27 06:05:35,737 p=12631 u=vscode n=ansible | [WARNING]: provided hosts list is empty, only localhost is available. Note that
+the implicit localhost does not match 'all'
+
+2025-08-27 06:05:35,768 p=12605 u=vscode n=ansiblelint.__main__ | Found VIRTUAL_ENV=/usr/local but we cannot use it for caching as it is not writable.
+2025-08-27 06:05:35,779 p=12631 u=vscode n=ansible | 1 plays in include_role_with_tag.yml
+2025-08-27 06:05:35,780 p=12631 u=vscode n=ansible | [WARNING]: Could not match supplied host pattern, ignoring: local
+
+2025-08-27 06:05:35,780 p=12631 u=vscode n=ansible | playbook: include_role_with_tag.yml
+2025-08-27 06:05:36,390 p=12648 u=vscode n=ansible | {
+    "ansible.builtin.runas": "Run As user",
+    "ansible.builtin.su": "Substitute User",
+    "ansible.builtin.sudo": "Substitute User DO",
+    "ansible.netcommon.enable": "Switch to elevated permissions on a network device",
+    "community.general.doas": "Do As user",
+    "community.general.dzdo": "Centrify's Direct Authorize",
+    "community.general.ksu": "Kerberos substitute user",
+    "community.general.machinectl": "Systemd's machinectl privilege escalation",
+    "community.general.pbrun": "PowerBroker run",
+    "community.general.pfexec": "profile based execution",
+    "community.general.pmrun": "Privilege Manager run",
+    "community.general.sesu": "CA Privileged Access Manager",
+    "community.general.sudosu": "Run tasks using sudo su -",
+    "containers.podman.podman_unshare": "Run tasks using podman unshare"
+}
